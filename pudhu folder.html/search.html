@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SEARCH - Kawasaki Bikes</title>
+<style>
+  body {
+    background-color: #0a0a0a;
+    font-family: Arial, sans-serif;
+    color: white;
+    margin: 0;
+    padding: 20px;
+  }
+  h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+  }
+  .gallery {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .bike-button {
+    background-color: #00a650;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    margin: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+  }
+  .bike-button:hover {
+    background-color: #008a3f;
+  }
+  .bike-button.selected {
+    background-color: #00732e;
+    box-shadow: 0 0 10px #00a650;
+  }
+  .back-link {
+    display: block;
+    margin: 30px auto 0 auto;
+    width: max-content;
+    background: #00a650;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    text-decoration: none;
+  }
+</style>
+</head>
+<body>
+
+<h1>SEARCH KAWASAKI BIKES</h1>
+
+<div class="gallery">
+    <a href="bike 1.html">
+  <button class="bike-button" data-bike="Ninja H2">Ninja H2</button>
+  <a href="bike 2.html">
+  <button class="bike-button" data-bike="Ninja 300">Ninja 300</button>
+  <a href="bike 3.html">
+  <button class="bike-button" data-bike="Ninja 650">Ninja 650</button>
+  <a href="bike 4.html">
+  <button class="bike-button" data-bike="Ninja ZX-10R">Ninja ZX-10R</button>
+  <a href="bike 5.html">
+  <button class="bike-button" data-bike="Ninja 250R">Ninja z900</button>
+</div>
+
+<a href="index.html" class="back-link">Back to Home</a>
+
+<script>
+  const buttons = document.querySelectorAll('.bike-button');
+
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      // Remove 'selected' class from all buttons
+      buttons.forEach(btn => btn.classList.remove('selected'));
+      // Add 'selected' class to clicked button
+      button.classList.add('selected');
+
+      // Optional: You can do something when a bike button is clicked,
+      // like display details or navigate, for now it just highlights.
+      console.log('Selected bike:', button.dataset.bike);
+    });
+  });
+</script>
+
+</body>
+</html>

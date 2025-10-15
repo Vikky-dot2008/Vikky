@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>KAWASAKI NINJA</title>
+<style>
+  body {
+    margin: 0;
+    background-color: black; /* Reverted to black background */
+    font-family: Arial, sans-serif;
+    color: white;
+  }
+  .top-bar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+    background: rgba(0, 0, 0, 0.6);
+  }
+  a.menu, a.search {
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    text-decoration: none;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  a.search svg {
+    fill: white;
+    width: 18px;
+    height: 18px;
+  }
+  .center-text {
+    margin-top: 150px;
+    text-align: center;
+  }
+  .kawasaki {
+    font-size: 48px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: white;
+    font-style: italic;
+  }
+  .ninja {
+    font-size: 48px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #00a650; /* Kawasaki green */
+    font-style: italic;
+  }
+</style>
+</head>
+<body>
+
+  <div class="top-bar">
+    <a href="menu.html" class="menu">MENU</a>
+    <a href="search.html" class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M15.5 14h-.79l-.28-.27a6.471 6.471 0 001.48-5.34C15.24 5.01 12.76 2.5 9.5 2.5S3.76 5.01 3.76 8.39c0 3.38 2.48 6 5.74 6a6.53 6.53 0 004.48-1.69l.27.28v.79l5 4.99L20.49 19l-4.99-5zM9.5 13a4.62 4.62 0 01-4.5-4.61 4.62 4.62 0 014.5-4.61 4.62 4.62 0 014.5 4.61 4.62 4.62 0 01-4.5 4.61z"/>
+      </svg>
+      SEARCH
+    </a>
+  </div>
+
+  <div class="center-text">
+    <div class="kawasaki">KAWASAKI</div>
+    <div class="ninja">NINJA</div>
+  </div>
+
+</body>
+</html>
